@@ -67,30 +67,34 @@ img.foto{width:100%;height:auto;object-fit:cover;padding:0;border:0}
 @media(max-width:760px){header{grid-template-columns:0 1fr 70px;column-gap:8px}header .marca{white-space:normal;font-size:21px}}
 .dm{font-style:italic;color:var(--rojo)}
 @media(max-width:760px){header .dm{display:block}}
-header{background-color:var(--crema)}
-header::after{height:16px;background-color:var(--amarillo)}
-.hero{background:var(--crema);min-height:72vh}
-.hero>div::before{content:"";display:block;width:min(260px,60vw);height:30px;margin:0 auto 34px;transform:rotate(-3deg);background:repeating-linear-gradient(90deg,#161616 0 2px,transparent 2px 50px) bottom/100% 16px repeat-x,repeating-linear-gradient(90deg,#161616 0 1px,transparent 1px 10px) bottom/100% 8px repeat-x,var(--amarillo)}
-.btn:first-of-type{background:var(--tinta);color:#fff;border-color:var(--tinta)}
 .flota{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:10;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;background:var(--rojo);color:#fff;border:3px solid #fff;box-shadow:0 6px 20px #0005}
 footer{padding-bottom:70px}
+.nota{margin:0 auto 8px!important;max-width:none!important}.nota a{color:inherit;text-decoration:none;background:#fff;border-radius:99px;padding:9px 18px;display:inline-block}
+.est{color:#e8a100;letter-spacing:2px}.est i{font-style:normal;background:linear-gradient(90deg,#e8a100 20%,#d8d4c8 20%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.abierto{margin:0 auto 22px!important;font-weight:700}
+.grande{font:700 72px/1 var(--serif)}.grande .est{font-size:40px;margin-left:12px}.grande small{display:block;font:400 14px Karla,sans-serif;margin-top:6px}
+.opiniones{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:28px 0}
+blockquote{background:#fff;padding:26px 22px;border-top:14px solid var(--amarillo);display:flex;flex-direction:column;justify-content:space-between;gap:16px}cite{font-size:14px;font-style:normal;font-weight:700}
+.mapa{display:block;width:100%;height:380px;border:0;margin:0 0 24px;outline:6px solid var(--amarillo)}
+@media(max-width:760px){.opiniones{grid-template-columns:1fr}}
 </style></head><body>
 <div class="aviso">Propuesta de muestra hecha por Lace. No es la web oficial de Retoucherie de Manuela.</div>
 <header><a class="marca" href="#" style="color:#fff;text-decoration:none">La Retoucherie <span class="dm">de Manuela</span></a>
-<button id="menu" aria-expanded="false" aria-controls="nav">Menú</button><nav id="nav"><a href="#taller">El taller</a><a href="#arreglos">Arreglos</a><a href="#piel">Ante y piel</a><a href="#visita">Visítanos</a></nav></header>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menú</button><nav id="nav"><a href="#taller">El taller</a><a href="#arreglos">Arreglos</a><a href="#piel">Ante y piel</a><a href="#resenas">Opiniones</a><a href="#visita">Visítanos</a></nav></header>
 <div class="hero">
 <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><pattern id="p" width="80" height="80" patternUnits="userSpaceOnUse">
 <g fill="none" stroke="#fff" stroke-width="1.2"><path d="M0 0L80 80M80 0L0 80" stroke-dasharray="6 5"/><circle cx="40" cy="40" r="9"/><path d="M37 37h.1M43 37h.1M37 43h.1M43 43h.1" stroke-width="3" stroke-linecap="round"/></g></pattern></defs><rect width="400" height="300" fill="url(#p)"/></svg>
 <div><h1>Tu ropa,<br><em>a tu medida</em></h1><p>Arreglos y transformaciones en el centro comercial El Pinar de Las Rozas.</p>
-<a class="btn" href="tel:+34916376241">Llamar al taller</a><a class="btn" href="#visita">Cómo llegar</a></div></div>
+<p class="nota"><a href="#resenas"><span class="est">★★★★<i>★</i></span> <b>4,2</b> · 75 reseñas en Google</a></p><p id="abierto" class="abierto" hidden></p><a class="btn" href="tel:+34916376241">Llamar al taller</a><a class="btn" href="#visita">Cómo llegar</a></div></div>
 <section id="taller" class="dos"><img class="foto" src="taller.jpg" alt="Manos marcando el bajo de un pantalón con una cinta métrica">
 <div><h2>Antes de comprar otro, <em>arréglalo</em></h2><p>La Retoucherie de Manuela nació en 1975 con una idea sencilla: que una prenda que te gusta vuelva a quedarte bien. En El Pinar puedes dejarla mientras haces la compra.</p></div></section>
 <div class="costura"></div>
 <section id="arreglos"><h2>Qué <em>arreglamos</em></h2><ul><li><h3>Bajos</h3><p>Pantalones, faldas y vestidos a tu medida.</p></li><li><h3>Entallar y estrechar</h3><p>Chaquetas y prendas que te quedan grandes.</p></li><li><h3>Cremalleras</h3><p>Cambiamos la que se ha roto o atascado.</p></li><li><h3>Forros</h3><p>Forro nuevo para abrigos y americanas.</p></li><li><h3>Ocasiones especiales</h3><p>Trajes de boda, comunión y disfraces.</p></li><li><h3>Ropa del hogar</h3><p>Cortinas, cojines y fundas.</p></li></ul>
 <h3 style="font-size:34px;margin-top:64px">¿Qué traes?</h3><div class="chips"><button type="button" aria-pressed="false" data-t="Bajos, cintura o cremallera. Tráelo y, si puedes, con los zapatos que sueles llevar.">Un pantalón</button><button type="button" aria-pressed="false" data-t="Entallado, mangas, cremallera o forro nuevo. Ven con la prenda y te la marcamos puesta.">Una chaqueta o abrigo</button><button type="button" aria-pressed="false" data-t="Bajo y ajustes. Si es para una boda o comunión, ven con tiempo y con el calzado del día.">Un vestido</button><button type="button" aria-pressed="false" data-t="Es nuestra especialidad. Enséñanos la prenda y te decimos qué se puede hacer.">Ante, cuero o piel</button><button type="button" aria-pressed="false" data-t="Trae las medidas apuntadas y la tela, y lo vemos.">Cortinas o fundas</button></div><p id="resp" aria-live="polite">Elige una prenda y te contamos cómo venir preparado.</p></section>
 <section class="piel" id="piel"><img src="ante.jpg" alt="Manos cosiendo una chaqueta de ante" style="display:block;width:min(100%,820px);height:auto;margin:0 auto 44px"><h2>Ante, cuero, <em>piel y punto</em></h2><p>Los tejidos delicados necesitan otras manos. Es nuestra especialidad: enséñanos la prenda antes de darla por perdida.</p></section>
+<section id="resenas"><h2>Lo que dicen <em>en Google</em></h2><p class="grande">4,2 <span class="est">★★★★<i>★</i></span><small>75 reseñas · consultado el 14/12/2026</small></p><div class="opiniones"><blockquote><p>«Llevo años siendo clienta y siempre me han atendido estupendamente.»</p><cite>Clienta · reseña en Google</cite></blockquote><blockquote><p>«Excelente relación calidad precio. Muy buen servicio de Geri. Rápido y eficiente.»</p><cite>Julio M. · reseña en Google</cite></blockquote><blockquote><p>«Siempre muy amables y dispuestas. Buen trabajo.»</p><cite>Laura M. · reseña en Google</cite></blockquote></div><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Retoucherie+de+Manuela+Centro+Comercial+El+Pinar+Las+Rozas">Ver todas las reseñas</a></section>
 <section id="visita"><div><h2>Ven a <em>vernos</em></h2>
-<table><tr><td>Lunes a domingo</td><td>10:00 – 22:00</td></tr><tr><td>Dónde</td><td>C.C. Carrefour El Pinar, local 13<br>Ctra. de A Coruña, km 22<br>Las Rozas de Madrid</td></tr><tr><td>Teléfono</td><td>916 376 241</td></tr></table>
+<table><tr><td>Lunes a sábado</td><td>9:30 – 21:30</td></tr><tr><td>Domingo</td><td>Cerrado</td></tr><tr><td>Dónde</td><td>C.C. Carrefour El Pinar, local 13<br>Ctra. de A Coruña, km 22<br>Las Rozas de Madrid</td></tr><tr><td>Teléfono</td><td>916 376 241</td></tr></table><iframe class="mapa" title="Mapa: La Retoucherie de Manuela en el C.C. El Pinar" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=40.5239035,-3.8845926&z=16&hl=es&output=embed"></iframe>
 <span><a class="btn" href="tel:+34916376241">Llamar</a><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Retoucherie+de+Manuela+Centro+Comercial+El+Pinar+Las+Rozas">Abrir en Maps</a></span></div>
 </section>
 <footer>Arreglos de ropa en Las Rozas · 916 376 241<br>Muestra de diseño de Lace<br>Imágenes ilustrativas generadas con IA<div class="gigante">Retoucherie<span class="dm" style="display:block;font-size:.55em;line-height:1.1;padding-bottom:.2em">de Manuela</span></div></footer>
@@ -109,4 +113,7 @@ const t=d.querySelector('.tira'),c=d.querySelector('#cm');let done=false;
 const tick=()=>{if(done)return;c.textContent=Math.floor(t.offsetWidth/50)+' cm';requestAnimationFrame(tick)};tick();
 const fin=()=>{if(done)return;done=true;d.classList.add('fin');document.body.style.overflow='';setTimeout(()=>d.remove(),800)};
 t.addEventListener('animationend',fin);d.onclick=fin;setTimeout(fin,3200)})();
+(()=>{const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Madrid',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+const m=+p.hour*60+ +p.minute,o=p.weekday!=='Sun'&&m>=570&&m<1290,e=document.getElementById('abierto');
+e.textContent=o?'● Abierto ahora, hasta las 21:30':'● Ahora cerrado · Lunes a sábado, 9:30 a 21:30';e.hidden=false})();
 </script></body></html>
