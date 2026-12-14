@@ -63,6 +63,7 @@ footer{background:var(--amarillo);color:var(--tinta);position:relative;padding-t
 @keyframes tirar{to{width:100%}}
 #intro.fin .tira,#intro.fin #cm{opacity:0}#intro.fin i:first-child{transform:translateY(-100%)}#intro.fin i:nth-child(2){transform:translateY(100%)}
 @media(max-width:760px){header .marca{font-size:22px;white-space:nowrap}}
+img.foto{width:100%;height:auto;object-fit:cover;padding:0;border:0}
 </style></head><body>
 <div class="aviso">Propuesta de muestra hecha por Lace. No es la web oficial de Retoucherie de Manuela.</div>
 <header><a class="marca" href="#" style="color:#fff;text-decoration:none">La Retoucherie</a>
@@ -72,7 +73,7 @@ footer{background:var(--amarillo);color:var(--tinta);position:relative;padding-t
 <g fill="none" stroke="#fff" stroke-width="1.2"><path d="M0 0L80 80M80 0L0 80" stroke-dasharray="6 5"/><circle cx="40" cy="40" r="9"/><path d="M37 37h.1M43 37h.1M37 43h.1M43 43h.1" stroke-width="3" stroke-linecap="round"/></g></pattern></defs><rect width="400" height="300" fill="url(#p)"/></svg>
 <div><h1>Tu ropa,<br><em>a tu medida</em></h1><p>Arreglos y transformaciones en el centro comercial El Pinar de Las Rozas.</p>
 <a class="btn" href="tel:+34916376241">Llamar al taller</a><a class="btn" href="#visita">Cómo llegar</a></div></div>
-<section id="taller" class="dos"><div class="foto">Aquí va una foto real<br>del mostrador y el taller</div>
+<section id="taller" class="dos"><img class="foto" src="taller.jpg" alt="Manos marcando el bajo de un pantalón con una cinta métrica">
 <div><h2>Antes de comprar otro, <em>arréglalo</em></h2><p>La Retoucherie de Manuela nació en 1975 con una idea sencilla: que una prenda que te gusta vuelva a quedarte bien. En El Pinar puedes dejarla mientras haces la compra.</p></div></section>
 <div class="costura"></div>
 <section id="arreglos"><h2>Qué <em>arreglamos</em></h2><ul><li><h3>Bajos</h3><p>Pantalones, faldas y vestidos a tu medida.</p></li><li><h3>Entallar y estrechar</h3><p>Chaquetas y prendas que te quedan grandes.</p></li><li><h3>Cremalleras</h3><p>Cambiamos la que se ha roto o atascado.</p></li><li><h3>Forros</h3><p>Forro nuevo para abrigos y americanas.</p></li><li><h3>Ocasiones especiales</h3><p>Trajes de boda, comunión y disfraces.</p></li><li><h3>Ropa del hogar</h3><p>Cortinas, cojines y fundas.</p></li></ul>
@@ -81,8 +82,8 @@ footer{background:var(--amarillo);color:var(--tinta);position:relative;padding-t
 <section id="visita" class="dos"><div><h2>Ven a <em>vernos</em></h2>
 <table><tr><td>Lunes a domingo</td><td>10:00 – 22:00</td></tr><tr><td>Dónde</td><td>C.C. Carrefour El Pinar, local 13<br>Ctra. de A Coruña, km 22<br>Las Rozas de Madrid</td></tr><tr><td>Teléfono</td><td>916 376 241</td></tr></table>
 <span><a class="btn" href="tel:+34916376241">Llamar</a><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Retoucherie+de+Manuela+Centro+Comercial+El+Pinar+Las+Rozas">Abrir en Maps</a></span></div>
-<div class="foto">Aquí va una foto<br>de la fachada del local</div></section>
-<footer>Arreglos de ropa en Las Rozas · 916 376 241<br>Muestra de diseño de Lace<div class="gigante">Retoucherie</div></footer>
+<img class="foto" src="rincon.jpg" alt="Máquina de coser en un taller de arreglos"></section>
+<footer>Arreglos de ropa en Las Rozas · 916 376 241<br>Muestra de diseño de Lace<br>Imágenes ilustrativas generadas con IA<div class="gigante">Retoucherie</div></footer>
 <script>
 const m=document.getElementById('menu'),n=document.getElementById('nav'),set=o=>{n.classList.toggle('abierto',o);m.setAttribute('aria-expanded',o)};
 m.onclick=()=>set(!n.classList.contains('abierto'));n.onclick=()=>set(false);
