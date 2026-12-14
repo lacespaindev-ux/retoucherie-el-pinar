@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>La Retoucherie de Manuela · El Pinar, Las Rozas (muestra)</title>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5/700.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/karla@5/400.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/karla@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5/700.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow-condensed@5/700-italic.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/karla@5/400.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/karla@5/700.css">
 <style>
 :root{--azul:#17368f;--crema:#f6f2e9;--tinta:#141a2e;--serif:'Cormorant Garamond',Georgia,serif}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
@@ -65,9 +65,15 @@ footer{background:var(--amarillo);color:var(--tinta);position:relative;padding-t
 @media(max-width:760px){header .marca{font-size:22px;white-space:nowrap}}
 img.foto{width:100%;height:auto;object-fit:cover;padding:0;border:0}
 @media(max-width:760px){header{grid-template-columns:0 1fr 70px;column-gap:8px}header .marca{white-space:normal;font-size:21px}}
+.dm{font-style:italic;color:var(--rojo)}
+header{background-color:var(--crema)}
+header::after{height:16px;background-color:var(--amarillo)}
+.hero{background:var(--crema);min-height:72vh}
+.hero>div::before{content:"";display:block;width:min(260px,60vw);height:30px;margin:0 auto 34px;transform:rotate(-3deg);background:repeating-linear-gradient(90deg,#161616 0 2px,transparent 2px 50px) bottom/100% 16px repeat-x,repeating-linear-gradient(90deg,#161616 0 1px,transparent 1px 10px) bottom/100% 8px repeat-x,var(--amarillo)}
+.btn:first-of-type{background:var(--tinta);color:#fff;border-color:var(--tinta)}
 </style></head><body>
 <div class="aviso">Propuesta de muestra hecha por Lace. No es la web oficial de Retoucherie de Manuela.</div>
-<header><a class="marca" href="#" style="color:#fff;text-decoration:none">La Retoucherie de Manuela</a>
+<header><a class="marca" href="#" style="color:#fff;text-decoration:none">La Retoucherie <span class="dm">de Manuela</span></a>
 <button id="menu" aria-expanded="false" aria-controls="nav">Menú</button><nav id="nav"><a href="#taller">El taller</a><a href="#arreglos">Arreglos</a><a href="#piel">Ante y piel</a><a href="#visita">Visítanos</a></nav></header>
 <div class="hero">
 <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><pattern id="p" width="80" height="80" patternUnits="userSpaceOnUse">
@@ -84,7 +90,7 @@ img.foto{width:100%;height:auto;object-fit:cover;padding:0;border:0}
 <table><tr><td>Lunes a domingo</td><td>10:00 – 22:00</td></tr><tr><td>Dónde</td><td>C.C. Carrefour El Pinar, local 13<br>Ctra. de A Coruña, km 22<br>Las Rozas de Madrid</td></tr><tr><td>Teléfono</td><td>916 376 241</td></tr></table>
 <span><a class="btn" href="tel:+34916376241">Llamar</a><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Retoucherie+de+Manuela+Centro+Comercial+El+Pinar+Las+Rozas">Abrir en Maps</a></span></div>
 </section>
-<footer>Arreglos de ropa en Las Rozas · 916 376 241<br>Muestra de diseño de Lace<br>Imágenes ilustrativas generadas con IA<div class="gigante">Retoucherie<span style="display:block;font-size:.55em;line-height:1.1;padding-bottom:.2em">de Manuela</span></div></footer>
+<footer>Arreglos de ropa en Las Rozas · 916 376 241<br>Muestra de diseño de Lace<br>Imágenes ilustrativas generadas con IA<div class="gigante">Retoucherie<span class="dm" style="display:block;font-size:.55em;line-height:1.1;padding-bottom:.2em">de Manuela</span></div></footer>
 <script>
 const m=document.getElementById('menu'),n=document.getElementById('nav'),set=o=>{n.classList.toggle('abierto',o);m.setAttribute('aria-expanded',o)};
 m.onclick=()=>set(!n.classList.contains('abierto'));n.onclick=()=>set(false);
